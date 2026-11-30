@@ -5,7 +5,7 @@ const settings = {
   author: '‎',
   botName: "Knight Bot",
   botOwner: 'Malikmosh', // Your name
-  ownerNumber: '256700273834', //Set your number here without + symbol, just add country code & number without any space
+  ownerNumber: '256707291114', //Set your number here without + symbol, just add country code & number without any space
   giphyApiKey: 'qnl7ssQChTdPjsKta2Ax2LMaGXz303tq',
   commandMode: "private",
   maxStoreMessages: 20, 
